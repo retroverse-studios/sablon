@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
+import { bySlug, figure } from '../core/figures';
 import { link, unlink } from '../core/link';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { title } from '../core/tell';
+import { All, One } from './Figures';
 import { Front } from './Front';
 import { Keep } from './Keep';
 import { Own } from './Own';
@@ -14,9 +16,9 @@ const CODE = 'https://github.com/retroverse-studios/sablon', TITLE = document.ti
 type Draft = { id: string | null; asked: string; note: string };
 /** A reading. Its code is made once, because a link is scrambled afresh each time. How many marks there were is known only just after they are made: a link does not hold it. */
 type Open = { four: number[]; code: string; film: boolean; counts?: number[] };
-/** A page that is not a reading. */
-type Place = 'own' | null;
-const placeFor = (t: string): Place => (t === 'own' ? t : null);
+/** A page that is not a reading: a figure's number, or one of the others. */
+type Place = 'own' | 'figures' | number | null;
+const placeFor = (t: string): Place => { if (t === 'own' || t === 'figures') return t; const n = t.startsWith('figure-') ? bySlug(t.slice(7)) : -1; return n < 0 ? null : n; };
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
@@ -47,7 +49,7 @@ export function App() {
   }, [open, kept, question, note]);
   const film = open?.film;
   useEffect(() => { if (!film) { if (way || open || place !== null) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); } }, [way, open?.code, place]);
-  useEffect(() => { document.title = place ? 'Marks you made yourself: SABLON' : open ? `${title(open.four)}: SABLON` : TITLE; }, [open, place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${figure(place).name}: SABLON` : place ? `${place === 'own' ? 'Marks you made yourself' : 'The sixteen figures'}: SABLON` : open ? `${title(open.four)}: SABLON` : TITLE; }, [open, place]);
 
   const show = (four: number[], film: boolean, counts?: number[]) => {
     const code = link(four);
@@ -71,11 +73,12 @@ export function App() {
       <header className="bar">
         <button className="brand" onClick={again}>SABLON</button>
         {!way && !open && place === null && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
+        <a href="#figures" aria-current={place === 'figures' ? 'page' : undefined}>Figures</a>
         <a href="https://sablon-2600.retroverse.studio/">Atari version</a>
       </header>
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
-        {place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(four) => show(four, true)} /> : open ? (
+        {place === 'figures' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(four) => show(four, true)} /> : open ? (
           <Told key={open.code} head={top} {...open} question={question} again={again}>
             <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
           </Told>

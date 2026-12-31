@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { chart, count, figure, FIGURES, from, how, rows } from '../src/core/figures';
+import { bySlug, canJudge, chart, count, figure, FIGURES, from, how, inside as flip, over, rows, slug } from '../src/core/figures';
 import { link, unlink } from '../src/core/link';
 import { APART, pairs, poke, STRAY, type Mark } from '../src/core/marks';
 import { inside, KEY, merge, pack, put, read, take } from '../src/core/shelf';
-import { tell } from '../src/core/tell';
+import { houses, HOUSES, tell } from '../src/core/tell';
 import { act } from '../src/ui/act';
 import cartridge from './cartridge.json';
 
@@ -20,6 +20,18 @@ describe('the sum', () => {
   it('always leaves a Judge with an even number of dots', () => { for (let n = 0; n < 65536; n += 7) expect(rows(chart(four(n))[14]!).reduce((a, b) => a + b, 0) % 2).toBe(0); });
   it('makes one dot of an odd row and two of an even one', () => { expect(rows(count([9, 6, 11, 8]))).toEqual([1, 2, 1, 2]); expect(FIGURES).toHaveLength(16); });
   it('can say how every figure was made', () => { const f = chart([1, 2, 3, 4]); f.forEach((_, i) => expect(how(f, i)).not.toMatch(/undefined/)); expect(from(14)).toEqual([12, 13]); expect(how(f, 0, [3, 4, 5, 6])).toMatch('3, 4, 5 and 6 marks'); });
+});
+describe('the figures', () => {
+  it('have a page each', () => { FIGURES.forEach((f, n) => { expect(bySlug(slug(n))).toBe(n); for (const t of [f.is, f.for, f.not, f.asked, f.told]) expect(t).toBeTruthy(); }); expect(slug(bySlug('the-dragons-head'))).toBe('the-dragons-head'); });
+  it('turn over and inside out', () => FIGURES.forEach((_, n) => { expect(rows(over(n))).toEqual(rows(n).reverse()); expect(rows(flip(n))).toEqual(rows(n).map((r) => 3 - r)); }));
+  it('can be the Judge in eight cases, each in the same number of charts', () => { const n = Array(16).fill(0) as number[]; for (let i = 0; i < 65536; i++) n[chart(four(i))[14]!]!++; expect(n).toEqual(FIGURES.map((_, k) => (canJudge(k) ? 8192 : 0))); });
+});
+describe('the longer reading', () => {
+  it('has a line of its own for every figure in every house', () => { const all = HOUSES.flatMap((h) => h.says); expect(all).toHaveLength(192); expect(new Set(all).size).toBe(192); });
+  it('takes the first twelve figures, and says which houses share one', () => {
+    const f = chart([10, 10, 3, 4]), h = houses(f); expect(h.map((x) => x.n)).toEqual(f.slice(0, 12)); expect(h[0]!.also).toContain('2, Money'); expect(h[1]!.also).toContain('1, You');
+    h.forEach((x, i) => expect(x.also.length).toBe(f.slice(0, 12).filter((n) => n === f[i]).length - 1));
+  });
 });
 describe('a link', () => {
   it('from the cartridge opens here', () => { for (const [code, f] of cartridge.links) expect(unlink(code as string)).toEqual(f); });

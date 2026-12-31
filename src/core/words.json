@@ -4,97 +4,177 @@
    "name": "The People",
    "latin": "Populus",
    "means": "A crowd, and what it thinks. It goes along with whatever is near it.",
-   "good": 1
+   "good": 1,
+   "is": "Two, and two, and two, and two. It is full, and there is no way through the middle. It has no opinion of its own. It takes on the opinion of whatever is beside it, as crowds do.",
+   "for": "Parties, meetings, and anything that needs a lot of hands.",
+   "not": "Secrets, and being by yourself. Among bad figures it is a bad one.",
+   "asked": "What will people say?",
+   "told": "All of it, and then something else by Friday."
   },
   {
    "name": "Sorrow",
    "latin": "Tristitia",
    "means": "Sadness and heavy going. Good for building, digging and anything that has to stay put.",
-   "good": 0
+   "good": 0,
+   "is": "Joy, the other way up. The dot is at the bottom now, under everything, like a boot in a ditch. It is sad, and slow, and low down. It is also where you would put a foundation.",
+   "for": "Digging, building, planting, and everything else that has to stay where you put it.",
+   "not": "Most of the rest, for a while. It does not say how long. It is not for ever.",
+   "asked": "Is it me, or is it uphill?",
+   "told": "It is uphill."
   },
   {
    "name": "White",
    "latin": "Albus",
    "means": "Peace, wisdom and a clear head. Good, though not strong.",
-   "good": 2
+   "good": 2,
+   "is": "A glass, standing up. It is peace, and thinking, and knowing a thing when you see it. It is good in a quiet way, and it will not push. You have to stop talking to hear what it says.",
+   "for": "Learning, writing, mending, and sleeping on it.",
+   "not": "Shouting. If you need a door broken down, ask for The Boy.",
+   "asked": "What should I say to them?",
+   "told": "Less than you had planned."
   },
   {
    "name": "Great Fortune",
    "latin": "Fortuna Major",
    "means": "Success that lasts, by your own work, often after a hard start.",
-   "good": 2
+   "good": 2,
+   "is": "Wide at the top, and then one dot under another, like a tree with a good trunk. It is the best one in the lists. It is slow. The start is often hard, and you do it yourself.",
+   "for": "Nearly everything, and above all the things that take years.",
+   "not": "Nothing much, unless you wanted it by lunchtime.",
+   "asked": "Will it be worth it?",
+   "told": "Yes. You asked that last year as well."
   },
   {
    "name": "Red",
    "latin": "Rubeus",
    "means": "Temper and passion. A warning to slow down.",
-   "good": 0
+   "good": 0,
+   "is": "White, upside down. The glass has been knocked over, and it was full. It is heat, and a loud voice, and a thing said that cannot be put back. Some readers stop if it comes up first, and leave the question for another day.",
+   "for": "Hot dinners. Getting very cross about something that deserves it.",
+   "not": "Letters, telephones, and driving.",
+   "asked": "Do you know what they did?",
+   "told": "No. Tell me tomorrow."
   },
   {
    "name": "Gain",
    "latin": "Acquisitio",
    "means": "Getting something. Good, unless you wanted to be rid of it.",
-   "good": 2
+   "good": 2,
+   "is": "Two bowls the right way up, and both can be filled. You get what you were after, or you get more of what you have. Look round first, and see if there is anywhere to put it.",
+   "for": "Money, jobs, presents, and vegetables.",
+   "not": "Colds. If the question was about getting rid of something, then this is the wrong answer.",
+   "asked": "Will I win the marrow at the raffle?",
+   "told": "Yes. And the other two."
   },
   {
    "name": "The Meeting",
    "latin": "Conjunctio",
    "means": "Things or people coming together. Good among good figures, and bad among bad ones.",
-   "good": 1
+   "good": 1,
+   "is": "Two dots close in to one and one, and open out to two again. It is a crossroads, or a waist, or two people who stop to talk. What happens next depends on who they are.",
+   "for": "Meeting, joining, finding what was lost, and mending a quarrel.",
+   "not": "Being left alone. In good company it is good, and in bad company you should count your spoons.",
+   "asked": "Should I ring them?",
+   "told": "They are looking at the telephone too."
   },
   {
    "name": "The Dragon's Head",
    "latin": "Caput Draconis",
    "means": "A way in. Good for beginnings.",
-   "good": 2
+   "good": 2,
+   "is": "Two at the top, like an open mouth, and a long way down. It is a door with a light behind it. The dragon is an old way of talking about the two places where the Moon crosses the path of the Sun.",
+   "for": "Beginnings of every kind. First days, first pages, and the first biscuit.",
+   "not": "Endings. You can go in, and that is all it says.",
+   "asked": "Am I ready to start?",
+   "told": "Nobody is. The door is still open."
   },
   {
    "name": "Joy",
    "latin": "Laetitia",
    "means": "Happiness and good health. Good for nearly everything.",
-   "good": 2
+   "good": 2,
+   "is": "One dot up in the air, over three rows with their feet on the ground. It is a fountain, or a hat being thrown. Things look up, and so do you.",
+   "for": "Nearly everything. Good health, good news, and good weather to hang out washing.",
+   "not": "Keeping a straight face.",
+   "asked": "Is it all right to be this pleased?",
+   "told": "Yes. There is no form to fill in."
   },
   {
    "name": "The Prison",
    "latin": "Carcer",
    "means": "Walls, waiting and being held back. They also keep things safe.",
-   "good": 0
+   "good": 0,
+   "is": "A dot at the top and a dot at the bottom, with a space shut in between them. It is a room, and the door is closed. Walls keep things in. They keep things out as well.",
+   "for": "Keeping something safe, finishing a long job, and staying in when it rains.",
+   "not": "Hurrying. It means delay in most lists, and sometimes it means that you are holding the door shut yourself.",
+   "asked": "When will it be ready?",
+   "told": "It said Tuesday. It did not say which."
   },
   {
    "name": "Loss",
    "latin": "Amissio",
    "means": "Something goes. Bad, except in love, or when you want it gone.",
-   "good": 0
+   "good": 0,
+   "is": "The same two bowls, upside down, and it has all run out. The lists say it is a bad one, and then they say \"except in love\". Things have to be let go of there, such as being right.",
+   "for": "Clearing out, giving up something, and love.",
+   "not": "Lending. If it goes, it does not look as if it is coming back.",
+   "asked": "Where is my other glove?",
+   "told": "It has started a new life."
   },
   {
    "name": "The Girl",
    "latin": "Puella",
    "means": "Harmony and charm. Pleasant, and somebody still has to do the work.",
-   "good": 2
+   "good": 2,
+   "is": "Something pretty, and easy to like. It is about getting on with people, and making a place nice to be in. The lists are pleased with it, and add that it does not get a great deal done.",
+   "for": "Friends, music, making up, and new curtains.",
+   "not": "The washing up. Somebody has to, and it was not mentioned.",
+   "asked": "Should I wear the green one?",
+   "told": "You had decided before you asked."
   },
   {
    "name": "Lesser Fortune",
    "latin": "Fortuna Minor",
    "means": "Quick success, with help from others. It does not stay long.",
-   "good": 2
+   "good": 2,
+   "is": "Great Fortune, standing on its head. The trunk is in the air and the leaves are on the ground, so it will not stand for long. It is good news all the same, and somebody else had a hand in it.",
+   "for": "Anything short. A lift to the station. A favour. The last seat.",
+   "not": "Anything that you meant to keep.",
+   "asked": "Is this my lucky day?",
+   "told": "It is your lucky quarter of an hour. Go."
   },
   {
    "name": "The Boy",
    "latin": "Puer",
    "means": "Energy without much thought. Bad for most things, but not for love or a fight.",
-   "good": 0
+   "good": 0,
+   "is": "The Girl, upside down, and he has not noticed. It is all energy, and there is no plan. The old lists do not trust it, except in two things, which are love and a fight.",
+   "for": "Starting, daring, and getting the lid off.",
+   "not": "Anything with instructions.",
+   "asked": "How hard can it be?",
+   "told": "You are about to find out, and so is the wall."
   },
   {
    "name": "The Dragon's Tail",
    "latin": "Cauda Draconis",
    "means": "A way out. Good for endings, and for little else.",
-   "good": 0
+   "good": 0,
+   "is": "The same dragon, seen from behind. A long way, and then two feet running off. Something is over, or ought to be. The lists do not like it, and some readers stop if it comes up first. But it is the one that you want when you are trying to leave.",
+   "for": "Finishing, leaving, and taking down the decorations.",
+   "not": "Starting. Whatever you begin under this one, it is already looking at its watch.",
+   "asked": "Is it finished?",
+   "told": "It was finished in March. Put it down."
   },
   {
    "name": "The Road",
    "latin": "Via",
    "means": "Change and travel. Good for a journey, and less good for staying as you are.",
-   "good": 0
+   "good": 0,
+   "is": "One dot, and one, and one, and one. It is the thinnest figure there is, and it looks like what it is called. Something is on the move, and it may be you.",
+   "for": "Travel, leaving, and anything that has to change. If you are stuck, you will be glad to see it.",
+   "not": "Staying as you are. The old lists count it as a bad one, because most of the people who asked wanted something to last.",
+   "asked": "Shall I stay in this evening?",
+   "told": "You have your coat on."
   }
  ],
  "says": [
@@ -187,5 +267,283 @@
    "Yes, with some work.",
    "Yes. Easily."
   ]
+ ],
+ "houses": [
+  {
+   "name": "You",
+   "about": "You, and how you come across",
+   "note": "",
+   "says": [
+    "You are being whoever is in the room.",
+    "You are carrying too much. Put one bag down.",
+    "You are thinking it over. Set a time to stop.",
+    "You are steadier than you look. You look fine.",
+    "You are cross. It is probably lunch.",
+    "You came for one thing and will leave with three.",
+    "You are in two minds. Introduce them.",
+    "You are new at this, and that is allowed.",
+    "You are cheerful, and it is catching. Stand near people.",
+    "You have shut a door, and you are holding the handle.",
+    "You have mislaid something. It may be your temper.",
+    "You are being charming. It is working.",
+    "You are in luck this morning. Move quickly.",
+    "You are halfway through the door, and nobody has said go.",
+    "You are done with something. You could say so.",
+    "You are on your way somewhere. Even your coat knows."
+   ]
+  },
+  {
+   "name": "Money",
+   "about": "Money, and things you own",
+   "note": "",
+   "says": [
+    "Everybody has some, and you are all counting it.",
+    "You are paying for a thing that you do not use.",
+    "Read the bill. All of it.",
+    "It adds up slowly. Leave it alone and it will go on.",
+    "You are annoyed about an amount. It is not a large one.",
+    "More comes in. Do not go looking for a use for it.",
+    "Two sums that ought to be one. Look at the small account.",
+    "The first coin in a new tin.",
+    "Something small that you are glad you bought.",
+    "It is safe. It is so safe that you cannot get at it.",
+    "There is a hole in the bucket. You know which one.",
+    "A present. Act surprised.",
+    "A little, soon, from somewhere silly.",
+    "You are about to buy it. Sleep first.",
+    "The last payment. Keep the letter.",
+    "It is going past. Wave."
+   ]
+  },
+  {
+   "name": "Brothers and sisters",
+   "about": "Brothers and sisters, neighbours and messages",
+   "note": "",
+   "says": [
+    "Everybody has been told but you.",
+    "An old grumble, still in good condition.",
+    "Write it down, and make it short.",
+    "One of them has always been on your side.",
+    "You were both seven when this began.",
+    "They owe you one, and they remember.",
+    "You both reach for the telephone at once.",
+    "Say hello to the new neighbours.",
+    "You will laugh at something that nobody else would get.",
+    "Somebody is not answering. Nor are you.",
+    "That was yours, and they have still got it.",
+    "Somebody says a kind thing, and then denies it.",
+    "Good news from next door. It may only be a parcel.",
+    "You have written it. Do not send it.",
+    "You could stop having that argument. You have had it.",
+    "A message is on the move. Check that it is not still in your pocket."
+   ]
+  },
+  {
+   "name": "Home",
+   "about": "Home, and where you began",
+   "note": "",
+   "says": [
+    "The kitchen is full, and nobody is cooking.",
+    "That tap.",
+    "Tidy one drawer. Only one.",
+    "It has good foundations, and a bad cupboard.",
+    "It is about the washing up. It always is.",
+    "More things. Where are they going to go?",
+    "Everybody is under one roof, for once.",
+    "A room with nothing in it yet.",
+    "The window is open, and somebody is singing badly.",
+    "Staying in. Good.",
+    "It is behind the sofa.",
+    "It looks nice. You moved one thing.",
+    "It will do for now. Now has been nine years.",
+    "You have started to take a wall down.",
+    "You could throw that away now.",
+    "Somebody is always just leaving. There are shoes everywhere."
+   ]
+  },
+  {
+   "name": "Fun",
+   "about": "Fun, and children",
+   "note": "",
+   "says": [
+    "A party, and you know four of them.",
+    "You have made a hobby into a job. Stop it.",
+    "A book, and nobody talking.",
+    "You are good at this. You could do it in front of people.",
+    "It is only a game. Put the board down.",
+    "One more. There is always one more.",
+    "It takes two to work the seesaw.",
+    "Try it once, badly.",
+    "This is what it is for.",
+    "A rainy afternoon and a jigsaw.",
+    "You lose, and you mind more than you say.",
+    "Somebody likes you. Everybody else has noticed.",
+    "You win the raffle. It is bath salts.",
+    "You are too old for that. It has never stopped you.",
+    "That joke is finished.",
+    "Go out. Leave the map."
+   ]
+  },
+  {
+   "name": "Jobs to do",
+   "about": "Everyday work, and looking after yourself",
+   "note": "The old books put illness here as well. Ask a doctor about that, and not a book.",
+   "says": [
+    "Many hands, and one of them is working.",
+    "It is heavy because you are carrying all of it.",
+    "Read the instructions. Yes, now.",
+    "Do a little every day, and be unbearable about it later.",
+    "Leave the computer alone for ten minutes.",
+    "You have finished, so they have given you another one.",
+    "Ask somebody to hold the other end.",
+    "Day one. Sharpen something.",
+    "You will enjoy it once you begin. It is very annoying.",
+    "The same thing as yesterday. It still counts.",
+    "You had a list. The list has gone.",
+    "Ask nicely, and it is done by Thursday.",
+    "Somebody else has done half of it. Say thank you.",
+    "You began at the end.",
+    "Cross it off. Go on, press hard.",
+    "You are doing it while doing something else."
+   ]
+  },
+  {
+   "name": "The other person",
+   "about": "Whoever is across the table, on your side or not",
+   "note": "",
+   "says": [
+    "They have asked everybody they know about you.",
+    "They are tired, and it is not about you.",
+    "They want to think. Let them.",
+    "You can lean on this one.",
+    "Two kettles, both boiling.",
+    "They give, and they also keep the score.",
+    "You want the same thing. Somebody has to say it first.",
+    "Introduce yourself again. You have both changed.",
+    "They are pleased to see you. It was not a trick.",
+    "They have made up their mind. You could knock.",
+    "You have both lost track of what it was about.",
+    "They are kinder than they sound.",
+    "They will help today. Do not leave it till Monday.",
+    "They have not been afraid of anybody yet.",
+    "Shake hands, and mean goodbye.",
+    "They are not staying. They have not said so."
+   ]
+  },
+  {
+   "name": "What is owed",
+   "about": "Debts, and what gets left behind",
+   "note": "The old books put death here. This one has nothing to say about that.",
+   "says": [
+    "Everybody wants the clock.",
+    "You are still sorry about it. They have forgotten.",
+    "Put it in writing.",
+    "Something old that is still in use.",
+    "Everybody remembers it differently, and loudly.",
+    "You get your umbrella back.",
+    "Split it down the middle. Take the smaller half.",
+    "Quits. Start again from nothing.",
+    "You owe somebody a cake.",
+    "It is locked up, and somebody has labelled the wrong key.",
+    "You will not see that book again.",
+    "Somebody left you a good recipe.",
+    "They let you off. Do not ask twice.",
+    "Pay it now, while you are brave.",
+    "That is paid. You may stop looking at the envelope.",
+    "It goes from hand to hand, and nobody has written it down."
+   ]
+  },
+  {
+   "name": "Far away",
+   "about": "Long journeys, and learning",
+   "note": "",
+   "says": [
+    "You are all looking at the same statue.",
+    "You have packed for four kinds of weather.",
+    "Read the chapter again. It was you, not the book.",
+    "It takes years to learn, and then you have it.",
+    "Somebody has their feet on your seat.",
+    "You come home with a heavier bag.",
+    "You meet somebody from two streets away.",
+    "Lesson one: hello.",
+    "Send a postcard. Say that the food is good.",
+    "The train is not coming. There is a café.",
+    "You turned left. It was a better town.",
+    "A stranger tells you the right platform.",
+    "There is one seat left, by the window.",
+    "You did not look at the map, and you are not going to.",
+    "You have learned that. You can give the book back.",
+    "Go. This is the figure's favourite house."
+   ]
+  },
+  {
+   "name": "Your name",
+   "about": "Your work, and what people say of you",
+   "note": "",
+   "says": [
+    "You are talked about. It is mostly your lunch.",
+    "You are the one who knows how the printer works. You always will be.",
+    "You are the only one who has read it.",
+    "They will remember this one. It has your name on it.",
+    "Do not answer that in front of everybody.",
+    "More money, and more meetings.",
+    "The right person is in the lift.",
+    "New badge. It has a spelling mistake.",
+    "They clapped, and it was not only to be polite.",
+    "The same chair, and a slightly better cushion.",
+    "Somebody has taken your idea. Have another.",
+    "They like you. It is a skill.",
+    "You get the credit. Share it, it was a team.",
+    "You volunteered. Your arm went up by itself.",
+    "Hand it over. Leave a note about the printer.",
+    "You are known for not being at your desk."
+   ]
+  },
+  {
+   "name": "Friends",
+   "about": "Friends, and what you hope for",
+   "note": "",
+   "says": [
+    "All of them at once. Get more chairs.",
+    "You wanted it for so long that you have forgotten why.",
+    "You can sit there and say nothing. That is the good kind.",
+    "They came when it was raining. Keep those.",
+    "They are right, and you will tell them next year.",
+    "What you hoped for, in a different colour.",
+    "Two friends of yours should meet. Then they will not need you.",
+    "Say yes to the one you do not know very well.",
+    "You laugh till it hurts.",
+    "One good one, for a long time.",
+    "You have lost touch. It is only a stamp.",
+    "One of them thinks more of you than you do.",
+    "Somebody gives you a lift, and will not take the petrol money.",
+    "Whose idea was this? It was yours.",
+    "You do not want that any more. You may want something else.",
+    "They have moved. You have the old address."
+   ]
+  },
+  {
+   "name": "Secrets",
+   "about": "Secrets, and what you do to yourself",
+   "note": "",
+   "says": [
+    "Everybody knows. They are being nice.",
+    "Nobody asked you to carry that.",
+    "You worked it out at three in the morning. Look again at ten.",
+    "You are better than you let on. Why is that?",
+    "You are cross with the wrong person.",
+    "You are keeping something that you do not even like.",
+    "You and the thing you are not talking about, in one small room.",
+    "You have a plan, and you have told nobody.",
+    "You are happier than you admit. We will not tell.",
+    "You built this wall, and it is very well made.",
+    "You will forget what you were worried about.",
+    "You are nice to everybody but one. It is you.",
+    "You got away with it. That is not the same as a plan.",
+    "You know exactly what you did.",
+    "Let that go. It has been trying to leave.",
+    "You are walking away from it, in a circle."
+   ]
+  }
  ]
 }

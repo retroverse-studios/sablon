@@ -15,3 +15,10 @@
 - **What went wrong.** On the smallest phone the buttons covered the Judge, and a reading printed from a phone ran to two sheets. Printed from a desktop, the book was squashed into the phone's shape, because the browser takes a sheet of paper for a small screen. The first tall page had a stain just where the figures go.
 
 **Live, the same day.** Michael tried it and was happy with it, so it is public.
+
+**The longer reading and the sixteen figures, the same day.**
+
+- **Twelve houses.** The first twelve figures of a chart each go in a house, and there is a line for every figure in every house. The old books put illness and death in two of them. The page says that they did, and leaves both alone.
+- **Two to add.** The page of figures has a sum to play with. It is the only rule in the game, and it is one that computers use as well.
+- **The names that are not there.** The figures have Arabic names, and those came first. Seven pages were read, and none said which name goes with which figure. So the page says that, and asks.
+- **What went wrong.** The test said that the adder was wrong, and it was the test that could not add.

@@ -66,6 +66,18 @@ footer { padding: 2.5rem var(--side); font-size: 1.08rem; color: var(--soft); } 
 .ghost { font: italic 30px 'Alegreya Sans', sans-serif; text-anchor: middle; fill: var(--soft); }
 .strip { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.3rem 2rem; align-items: center; padding: 0.6rem 0; min-height: 7.5rem; } .strip p { margin: 0; } .strip h1 { font-size: 1.6rem; }
 
+/* The longer reading */
+.long { border-top: 6px double var(--blue); padding-top: 1.2rem; margin-top: 1.4rem; } .long h2 { font-size: 1.7rem; } .houses li { border-top: 1px solid var(--line); } .houses li:last-child { border-bottom: 1px solid var(--line); margin-bottom: 1rem; } .houses button { display: flex; gap: 1rem; align-items: flex-start; width: 100%; text-align: left; padding: 0.6rem 0; } .houses .icon { width: 2rem; margin-top: 0.3rem; } .says { display: block; font-size: 1.3rem; line-height: 1.3; } .houses .small { display: block; line-height: 1.35; } .houses button:hover .says, .houses button[aria-pressed=true] .says { color: var(--blue); }
+
+/* The sixteen figures */
+.sixteen { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1.8rem 1rem; max-width: 84rem; margin: 1.5rem 0; } .sixteen a { display: block; text-align: center; text-decoration: none; line-height: 1.25; } .sixteen .icon { width: 3.6rem; margin: 0 auto 0.5rem; } .sixteen b { display: block; font: 400 1.2rem/1.2 Limelight, Georgia, serif; } .sixteen a:hover b { color: var(--blue); text-decoration: underline; text-underline-offset: 0.18em; }
+.page > section { margin-top: 2.5rem; } .page > section > p { max-width: 46rem; }
+.adder { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin: 1.2rem 0; } .adder > div { width: 11rem; text-align: center; } .adder .icon { width: 5rem; margin: 0 auto 0.6rem; } .adder .sign { width: auto; font: 400 2.6rem/1 Limelight, Georgia, serif; color: var(--blue); } .adder select { font: inherit; color: inherit; background: #fffaea; border: 1.5px solid var(--soft); border-radius: 6px; min-height: 46px; padding: 0.3rem; width: 100%; } .adder a { display: inline-flex; min-height: 46px; align-items: center; font: 400 1.25rem/1.2 Limelight, Georgia, serif; }
+.rows { border-collapse: collapse; } .rows td { padding: 0.15rem 1.4rem 0.15rem 0; }
+.one { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 46rem); gap: 1.5rem clamp(2rem, 6vw, 6rem); } .one > .big .icon { width: 9rem; margin: 0.5rem auto 1rem; } .one > .big { text-align: center; } .one h1 { font-size: clamp(2.6rem, 5.5vw, 4.2rem); } .one h2 { font-size: 1.7rem; margin-top: 1.8rem; } .one dl { margin: 1rem 0; } .one dl > div { border-top: 1px solid var(--line); padding: 0.5rem 0; } dt { font-weight: 700; color: var(--red); } dd { margin: 0; }
+blockquote { margin: 1.5rem 0; padding: 1rem 1.3rem; background: var(--deep); border-radius: 8px; } blockquote p { margin: 0; } blockquote .words { margin-top: 0.3rem; }
+.kin { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; } .kin a { display: flex; align-items: center; gap: 0.8rem; min-height: 44px; } .kin .icon { width: 1.8rem; }
+
 /* Marks you made yourself */
 .page { padding: 1rem var(--side); } .page > p, .page > .asked { max-width: 46rem; } .own h1 { margin-bottom: 0.8rem; }
 .four { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 0.8rem; margin: 1.2rem 0; } fieldset { border: 1.5px solid var(--line); border-radius: 8px; margin: 0; padding: 0.3rem 0.6rem 0.6rem; width: 9rem; min-width: 0; text-align: center; } legend { font-weight: 700; padding: 0 0.3rem; }
@@ -73,7 +85,9 @@ footer { padding: 2.5rem var(--side); font-size: 1.08rem; color: var(--soft); } 
 
 @media (max-width: 760px) {
   body { font-size: 1.2rem; }
-  .hero, .letters, .more, .reading { grid-template-columns: minmax(0, 1fr); } .hero .paint { min-height: 0; height: auto; aspect-ratio: 5 / 4; } .hero form { padding: 1.4rem var(--side) 1.8rem; }
+  .sixteen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem 0.5rem; } .sixteen .icon { width: 2.8rem; } .sixteen b { font-size: 1rem; } .sixteen small { font-size: 0.95rem; }
+  .adder > div { width: 9.2rem; } .adder { gap: 0.8rem; } .one > .big .icon { width: 6rem; }
+  .hero, .letters, .more, .reading, .one { grid-template-columns: minmax(0, 1fr); } .hero .paint { min-height: 0; height: auto; aspect-ratio: 5 / 4; } .hero form { padding: 1.4rem var(--side) 1.8rem; }
   .poking { padding: 0; } .poking .book { width: max(15rem, min(100%, (100svh - 13.5rem) * 0.5714)); min-width: 0; }
   .strip { position: sticky; bottom: 0; grid-template-columns: minmax(0, 1fr); background: var(--page); padding: 0.5rem var(--side) 0.6rem; min-height: 10rem; align-content: start; line-height: 1.35; } .strip h1 { font-size: 1.25rem; } .strip .ways { gap: 0.2rem 1.2rem; }
   .reading { padding-top: 0; } .reading .where { position: static; } .look { min-height: 0; } .reading .book { width: min(100%, 26rem); margin: 0 auto; }
@@ -88,5 +102,7 @@ footer { padding: 2.5rem var(--side); font-size: 1.08rem; color: var(--soft); } 
   .reading { display: block; padding: 0; } .reading .where { position: static; margin: 0 auto 4mm; width: 128mm; } svg[data-picking] .fig, svg[data-picking] .rule { opacity: 1 !important; }
   .where:has([data-tall]) { float: left; width: 57mm; margin: 0 7mm 2mm 0; } .reading .book { width: 100%; } .where:has([data-tall]) + .told .parts { grid-template-columns: 1fr !important; } ul.paper { clear: both; }
   .parts { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; border-bottom: 1px solid #999; margin-bottom: 3mm; } .parts li { break-inside: avoid; } .parts li:last-child { margin-bottom: 0; border-bottom: 0; } .parts button { padding: 1.3mm 0; } .parts .small, .told > p.small { display: none; }
-  ul.paper { display: block; columns: 2; column-gap: 7mm; font-size: 9.6pt; line-height: 1.35; } .paper li { margin-bottom: 1.8mm; break-inside: avoid; } .keep { display: contents; } .keep .paper { display: block; clear: both; margin: 0 0 3mm; white-space: pre-line; border-left: 0.6mm solid #999; padding-left: 4mm; }
+  .where:not(:has([data-tall])):has(+ .told [data-open]) { width: 104mm !important; }
+  .long { border: 0; padding: 0; margin: 0 0 3mm; } .long:not([data-open]), .long > p, .houses .small { display: none; } .long h2 { font-size: 14pt; margin: 0 0 1mm; } .houses { columns: 2; column-gap: 7mm; } .houses li { break-inside: avoid; } .houses li:last-child { margin: 0; } .houses button { padding: 0.9mm 0; min-height: 0; gap: 3mm; } .houses .icon { width: 5.5mm; margin-top: 0.6mm; } .houses .name { font-size: 9.6pt; } .says { font-size: 10.8pt; color: inherit !important; }
+  .told:not(:has([data-open])) ul.paper { display: block; columns: 2; column-gap: 7mm; font-size: 9.6pt; line-height: 1.35; } .paper li { margin-bottom: 1.8mm; break-inside: avoid; } .keep { display: contents; } .keep .paper { display: block; clear: both; margin: 0 0 3mm; white-space: pre-line; border-left: 0.6mm solid #999; padding-left: 4mm; }
 }

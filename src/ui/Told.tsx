@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { figure, from, how, place } from '../core/figures';
-import { tell } from '../core/tell';
+import { figure, from, how, place, slug } from '../core/figures';
+import { houses, tell } from '../core/tell';
 import { Book, Dots, Icon, useShape, type Shape } from './Book';
 
 const LAST = 11, PACE = 1900;
@@ -8,7 +8,7 @@ const LAST = 11, PACE = 1900;
 /** A figure in the chart: what it is called, how it was made, and what the old books say. */
 function About({ f, i, counts }: { f: number[]; i: number; counts?: number[] }) {
   const n = figure(f[i]!);
-  return <div className="about"><Icon n={f[i]!} /><div><h3>{n.name} <small lang="la">{n.latin}</small></h3><p><b>{place(i)}.</b> {how(f, i, counts)}</p><p>{n.means}</p></div></div>;
+  return <div className="about"><Icon n={f[i]!} /><div><h3>{n.name} <small lang="la">{n.latin}</small></h3><p><b>{place(i)}.</b> {how(f, i, counts)}</p><p>{n.means} <a href={'#figure-' + slug(f[i]!)}>More about it</a></p></div></div>;
 }
 
 /** The sum, large, on the left-hand page, as the chart has it: the one at the right was made first. */
@@ -24,7 +24,7 @@ export function Told({ head, four, counts, film, question, again, children }: {
   head: React.RefObject<HTMLHeadingElement | null>; four: number[]; counts?: number[]; film: boolean; question: string; again: () => void; children: React.ReactNode;
 }) {
   const shape = useShape(), { leaf: l } = shape, told = tell(four), f = told.figures;
-  const [step, setStep] = useState(film ? 0 : LAST), [rest, setRest] = useState(!film), [still, setStill] = useState(false), [part, setPart] = useState<number | null>(null), [chosen, choose] = useState<number | null>(null), [copied, setCopied] = useState('');
+  const [step, setStep] = useState(film ? 0 : LAST), [rest, setRest] = useState(!film), [still, setStill] = useState(false), [part, setPart] = useState<number | null>(null), [chosen, choose] = useState<number | null>(null), [copied, setCopied] = useState(''), [long, setLong] = useState(false);
   useEffect(() => { if (rest || still) return; const t = setTimeout(() => (step < LAST ? setStep(step + 1) : setRest(true)), step === 0 || step === LAST ? 1500 : PACE); return () => clearTimeout(t); }, [step, rest, still]);
   useEffect(() => { if (film && rest) head.current?.focus({ preventScroll: true }); }, [rest]);
   const copy = () => navigator.clipboard.writeText(location.href).then(() => setCopied('Copied.'), () => setCopied('Copy the address at the top of the browser.'));
@@ -50,6 +50,14 @@ export function Told({ head, four, counts, film, question, again, children }: {
           <li key={q.name}><button aria-pressed={part === i} onClick={() => { choose(null); setPart(part === i ? null : i); }}><Icon n={q.n} /><span><span className="name">{q.name}: {figure(q.n).name}</span><span className="words">{q.says}</span><span className="small">{q.why}</span></span></button></li>
         ))}</ol>
         <p className="small">{told.because} That is where the answer comes from. The sums are exact, and the meanings are only old.</p>
+        <section className="long" data-open={long || undefined}>
+          <h2>The longer reading</h2>
+          <p>In the 1500s and after, some readers put the first twelve figures into twelve houses, which came from astrology. So the chart had something to say about everything, whatever it was that you had asked.</p>
+          {long ? <><ol className="houses">{houses(f).map((h, i) => (
+            <li key={h.name}><button aria-pressed={chosen === i} onClick={() => { setPart(null); choose(chosen === i ? null : i); }}><Icon n={h.n} /><span><span className="name">{i + 1}. {h.name}: {figure(h.n).name}</span><span className="says">{h.words}</span><span className="small">{h.about}.{h.also.length > 0 && ` It has the same figure as house ${h.also.join('; and house ')}.`} {h.note}</span></span></button></li>
+          ))}</ol><p className="small tie">When the same figure turns up in two houses, the old readers took it that the two had something to do with each other.</p></>
+            : <p className="after"><button className="plain" onClick={() => setLong(true)}>Read all twelve houses</button></p>}
+        </section>
         {children}
         <p className="after"><button className="plain" onClick={copy}>Copy a link to this</button> <button className="plain" onClick={() => print()}>Print it</button> <button className="plain" onClick={again}>Ask something else</button> <span role="status">{copied}</span></p>
         <ul className="paper">{[...new Set(told.parts.map((q) => q.n))].map((n) => <li key={n}><b>{figure(n).name}</b> ({figure(n).latin}). {figure(n).means}</li>)}</ul>

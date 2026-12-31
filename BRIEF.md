@@ -1,6 +1,6 @@
 # SABLON: brief
 
-Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it, and picked the old book from three looks. Steps 1 to 4 of the order below are built and live. What is marked *proposed* is open.
+Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it, and picked the old book from three looks. All of it is built and live. What is marked *proposed* was the plan.
 
 ## What it is, *proposed*
 
@@ -19,7 +19,7 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 3. **The reading.** The four places of the cartridge: Past, Next, The Judge and You, with the answer.
 4. **The longer reading.** The first twelve figures in the twelve houses, which stand for parts of a life: money, home, work, friends. The beginner's book has them already.
 5. **The cartridge's links** open here, and its readings too. Marks that somebody made on paper can be put in by hand.
-6. **All sixteen figures,** each with a page: its Latin name and its Arabic one, what the old books said, and what it adds up to with the others.
+6. **All sixteen figures,** each with a page: its Latin name, what it is good for and not, and what it adds up to with the others.
 7. **How it works,** a step at a time, as a lesson in odd and even.
 8. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
 9. **A reading to print,** on one sheet. The beginner's book is on the cartridge's page, and the front page links to it.
@@ -36,10 +36,10 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 2. The marks and the sum, with a test that they agree with the cartridge for every one of the 65,536 charts. **Built.**
 3. The reading, the cartridge's links, marks made on paper, saved readings and printing on one sheet. **Built.**
 4. The front page. **Built, and live since 2026-12-31** at [sablon.retroverse.studio](https://sablon.retroverse.studio/).
-5. The twelve houses.
-6. The sixteen figures, and how it works.
+5. The twelve houses. **Built,** 2026-12-31: 192 lines, one for each figure in each house, in [`words/houses.txt`](words/houses.txt).
+6. The sixteen figures, and how it works. **Built,** 2026-12-31: a page each, and two of them to add. The Arabic names are not there: see below.
 
 ## To check before it goes on a page
 
-- The Arabic names of the figures. They differ from book to book, so they need a source that can be named, and somebody who reads Arabic would be better than a program.
-- The twelve houses, against more than the one page that the beginner's book used.
+- **The Arabic names of the figures.** Looked for on 2026-12-31 on Wikipedia in five languages and at the US National Library of Medicine. Only [the Persian page](https://fa.wikipedia.org/wiki/%D8%B1%D9%85%D9%84) has a list of sixteen names, and it does not say which name goes with which figure. So the page says that we have not found one. Savage-Smith and Smith, *Islamic Geomancy and a Thirteenth-Century Divinatory Device* (1980), is the book to look in, and somebody who reads Arabic would be better than a program.
+- **The twelve houses** rest on Agrippa, by way of the beginner's book. Other readers put the figures in the houses in another order.

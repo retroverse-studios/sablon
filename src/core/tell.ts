@@ -22,3 +22,8 @@ export function tell(four: number[]): Told {
 }
 /** What a reading comes to, in a few words. */
 export const title = (four: number[]) => { const t = tell(four); return `${figure(t.figures[14]!).name}. ${t.answer}`; };
+
+export interface House { name: string; about: string; note: string; says: string[] }
+export const HOUSES = words.houses as House[];
+/** The longer reading: the first twelve figures, one in each house. The same figure in two houses ties them together, so it says which others have it too. */
+export const houses = (figures: number[]) => HOUSES.map((h, i) => ({ ...h, n: figures[i]!, words: h.says[figures[i]!]!, also: HOUSES.flatMap((o, k) => (k !== i && figures[k] === figures[i] ? [`${k + 1}, ${o.name}`] : [])) }));

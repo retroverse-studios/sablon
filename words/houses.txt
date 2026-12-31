@@ -1,0 +1,206 @@
+# The longer reading: a figure in each of the twelve houses. A heading is the house, what it is about, and a note if there is one.
+# The houses are the ones in the beginner's book, after Agrippa. The lines are ours, from what each figure usually means.
+# 1 | You | You, and how you come across
+1111: You are on your way somewhere. Even your coat knows.
+2222: You are being whoever is in the room.
+1221: You have shut a door, and you are holding the handle.
+2112: You are in two minds. Introduce them.
+2211: You are steadier than you look. You look fine.
+1122: You are in luck this morning. Move quickly.
+2121: You came for one thing and will leave with three.
+1212: You have mislaid something. It may be your temper.
+1222: You are cheerful, and it is catching. Stand near people.
+2221: You are carrying too much. Put one bag down.
+1211: You are being charming. It is working.
+1121: You are halfway through the door, and nobody has said go.
+2212: You are thinking it over. Set a time to stop.
+2122: You are cross. It is probably lunch.
+2111: You are new at this, and that is allowed.
+1112: You are done with something. You could say so.
+# 2 | Money | Money, and things you own
+1111: It is going past. Wave.
+2222: Everybody has some, and you are all counting it.
+1221: It is safe. It is so safe that you cannot get at it.
+2112: Two sums that ought to be one. Look at the small account.
+2211: It adds up slowly. Leave it alone and it will go on.
+1122: A little, soon, from somewhere silly.
+2121: More comes in. Do not go looking for a use for it.
+1212: There is a hole in the bucket. You know which one.
+1222: Something small that you are glad you bought.
+2221: You are paying for a thing that you do not use.
+1211: A present. Act surprised.
+1121: You are about to buy it. Sleep first.
+2212: Read the bill. All of it.
+2122: You are annoyed about an amount. It is not a large one.
+2111: The first coin in a new tin.
+1112: The last payment. Keep the letter.
+# 3 | Brothers and sisters | Brothers and sisters, neighbours and messages
+1111: A message is on the move. Check that it is not still in your pocket.
+2222: Everybody has been told but you.
+1221: Somebody is not answering. Nor are you.
+2112: You both reach for the telephone at once.
+2211: One of them has always been on your side.
+1122: Good news from next door. It may only be a parcel.
+2121: They owe you one, and they remember.
+1212: That was yours, and they have still got it.
+1222: You will laugh at something that nobody else would get.
+2221: An old grumble, still in good condition.
+1211: Somebody says a kind thing, and then denies it.
+1121: You have written it. Do not send it.
+2212: Write it down, and make it short.
+2122: You were both seven when this began.
+2111: Say hello to the new neighbours.
+1112: You could stop having that argument. You have had it.
+# 4 | Home | Home, and where you began
+1111: Somebody is always just leaving. There are shoes everywhere.
+2222: The kitchen is full, and nobody is cooking.
+1221: Staying in. Good.
+2112: Everybody is under one roof, for once.
+2211: It has good foundations, and a bad cupboard.
+1122: It will do for now. Now has been nine years.
+2121: More things. Where are they going to go?
+1212: It is behind the sofa.
+1222: The window is open, and somebody is singing badly.
+2221: That tap.
+1211: It looks nice. You moved one thing.
+1121: You have started to take a wall down.
+2212: Tidy one drawer. Only one.
+2122: It is about the washing up. It always is.
+2111: A room with nothing in it yet.
+1112: You could throw that away now.
+# 5 | Fun | Fun, and children
+1111: Go out. Leave the map.
+2222: A party, and you know four of them.
+1221: A rainy afternoon and a jigsaw.
+2112: It takes two to work the seesaw.
+2211: You are good at this. You could do it in front of people.
+1122: You win the raffle. It is bath salts.
+2121: One more. There is always one more.
+1212: You lose, and you mind more than you say.
+1222: This is what it is for.
+2221: You have made a hobby into a job. Stop it.
+1211: Somebody likes you. Everybody else has noticed.
+1121: You are too old for that. It has never stopped you.
+2212: A book, and nobody talking.
+2122: It is only a game. Put the board down.
+2111: Try it once, badly.
+1112: That joke is finished.
+# 6 | Jobs to do | Everyday work, and looking after yourself | The old books put illness here as well. Ask a doctor about that, and not a book.
+1111: You are doing it while doing something else.
+2222: Many hands, and one of them is working.
+1221: The same thing as yesterday. It still counts.
+2112: Ask somebody to hold the other end.
+2211: Do a little every day, and be unbearable about it later.
+1122: Somebody else has done half of it. Say thank you.
+2121: You have finished, so they have given you another one.
+1212: You had a list. The list has gone.
+1222: You will enjoy it once you begin. It is very annoying.
+2221: It is heavy because you are carrying all of it.
+1211: Ask nicely, and it is done by Thursday.
+1121: You began at the end.
+2212: Read the instructions. Yes, now.
+2122: Leave the computer alone for ten minutes.
+2111: Day one. Sharpen something.
+1112: Cross it off. Go on, press hard.
+# 7 | The other person | Whoever is across the table, on your side or not
+1111: They are not staying. They have not said so.
+2222: They have asked everybody they know about you.
+1221: They have made up their mind. You could knock.
+2112: You want the same thing. Somebody has to say it first.
+2211: You can lean on this one.
+1122: They will help today. Do not leave it till Monday.
+2121: They give, and they also keep the score.
+1212: You have both lost track of what it was about.
+1222: They are pleased to see you. It was not a trick.
+2221: They are tired, and it is not about you.
+1211: They are kinder than they sound.
+1121: They have not been afraid of anybody yet.
+2212: They want to think. Let them.
+2122: Two kettles, both boiling.
+2111: Introduce yourself again. You have both changed.
+1112: Shake hands, and mean goodbye.
+# 8 | What is owed | Debts, and what gets left behind | The old books put death here. This one has nothing to say about that.
+1111: It goes from hand to hand, and nobody has written it down.
+2222: Everybody wants the clock.
+1221: It is locked up, and somebody has labelled the wrong key.
+2112: Split it down the middle. Take the smaller half.
+2211: Something old that is still in use.
+1122: They let you off. Do not ask twice.
+2121: You get your umbrella back.
+1212: You will not see that book again.
+1222: You owe somebody a cake.
+2221: You are still sorry about it. They have forgotten.
+1211: Somebody left you a good recipe.
+1121: Pay it now, while you are brave.
+2212: Put it in writing.
+2122: Everybody remembers it differently, and loudly.
+2111: Quits. Start again from nothing.
+1112: That is paid. You may stop looking at the envelope.
+# 9 | Far away | Long journeys, and learning
+1111: Go. This is the figure's favourite house.
+2222: You are all looking at the same statue.
+1221: The train is not coming. There is a café.
+2112: You meet somebody from two streets away.
+2211: It takes years to learn, and then you have it.
+1122: There is one seat left, by the window.
+2121: You come home with a heavier bag.
+1212: You turned left. It was a better town.
+1222: Send a postcard. Say that the food is good.
+2221: You have packed for four kinds of weather.
+1211: A stranger tells you the right platform.
+1121: You did not look at the map, and you are not going to.
+2212: Read the chapter again. It was you, not the book.
+2122: Somebody has their feet on your seat.
+2111: Lesson one: hello.
+1112: You have learned that. You can give the book back.
+# 10 | Your name | Your work, and what people say of you
+1111: You are known for not being at your desk.
+2222: You are talked about. It is mostly your lunch.
+1221: The same chair, and a slightly better cushion.
+2112: The right person is in the lift.
+2211: They will remember this one. It has your name on it.
+1122: You get the credit. Share it, it was a team.
+2121: More money, and more meetings.
+1212: Somebody has taken your idea. Have another.
+1222: They clapped, and it was not only to be polite.
+2221: You are the one who knows how the printer works. You always will be.
+1211: They like you. It is a skill.
+1121: You volunteered. Your arm went up by itself.
+2212: You are the only one who has read it.
+2122: Do not answer that in front of everybody.
+2111: New badge. It has a spelling mistake.
+1112: Hand it over. Leave a note about the printer.
+# 11 | Friends | Friends, and what you hope for
+1111: They have moved. You have the old address.
+2222: All of them at once. Get more chairs.
+1221: One good one, for a long time.
+2112: Two friends of yours should meet. Then they will not need you.
+2211: They came when it was raining. Keep those.
+1122: Somebody gives you a lift, and will not take the petrol money.
+2121: What you hoped for, in a different colour.
+1212: You have lost touch. It is only a stamp.
+1222: You laugh till it hurts.
+2221: You wanted it for so long that you have forgotten why.
+1211: One of them thinks more of you than you do.
+1121: Whose idea was this? It was yours.
+2212: You can sit there and say nothing. That is the good kind.
+2122: They are right, and you will tell them next year.
+2111: Say yes to the one you do not know very well.
+1112: You do not want that any more. You may want something else.
+# 12 | Secrets | Secrets, and what you do to yourself
+1111: You are walking away from it, in a circle.
+2222: Everybody knows. They are being nice.
+1221: You built this wall, and it is very well made.
+2112: You and the thing you are not talking about, in one small room.
+2211: You are better than you let on. Why is that?
+1122: You got away with it. That is not the same as a plan.
+2121: You are keeping something that you do not even like.
+1212: You will forget what you were worried about.
+1222: You are happier than you admit. We will not tell.
+2221: Nobody asked you to carry that.
+1211: You are nice to everybody but one. It is you.
+1121: You know exactly what you did.
+2212: You worked it out at three in the morning. Look again at ten.
+2122: You are cross with the wrong person.
+2111: You have a plan, and you have told nobody.
+1112: Let that go. It has been trying to leave.

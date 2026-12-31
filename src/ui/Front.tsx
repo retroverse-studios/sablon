@@ -16,7 +16,7 @@ export function Front({ question, ask, begin, shelf }: { question: string; ask: 
         <h2>How it works</h2>
         <ol>
           <li><b>Tap out a row of marks.</b> As many as you like. If the number is odd, the row is one dot. If it is even, it is two.</li>
-          <li><b>Four rows are a figure.</b> There are only sixteen, and each has a name, such as the Prison, or the Girl.</li>
+          <li><b>Four rows are a figure.</b> There are only <a href="#figures">sixteen</a>, and each has a name, such as the Prison, or the Girl.</li>
           <li><b>You make four, and they do the rest.</b> Four more come from their rows. Then they are added in pairs, until there is one.</li>
           <li><b>The last one is the Judge.</b> Argue with it. Everybody does.</li>
         </ol>
