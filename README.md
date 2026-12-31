@@ -1,8 +1,10 @@
 # SABLON
 
+**[Open the book](https://sablon.retroverse.studio/)**
+
 Make some marks on the page of an old book without counting them, and watch them add up to an answer. It is the big web version of [the Atari 2600 cartridge](https://github.com/retroverse-studios/sablon-2600), one of [the Fortune Machines](https://fortune.retroverse.studio/).
 
-**Status, 2026-12-31:** it plays a whole reading, and is not on the web yet. You tap out sixteen rows of marks, watch the sum, and read the Judge. You can also put in marks that you made on paper, open a link from the cartridge, save a reading, and print it. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
+**Status, 2026-12-31:** live, and it plays a whole reading. You tap out sixteen rows of marks, watch the sum, and read the Judge. You can also put in marks that you made on paper, open a link from the cartridge, save a reading, and print it. [`BRIEF.md`](BRIEF.md) is the plan and [`JOURNAL.md`](JOURNAL.md) is the story so far.
 
 It is for fun. There is no scientific evidence that marks in sand can tell anybody anything, and nothing here predicts anything.
 

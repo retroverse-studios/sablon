@@ -13,3 +13,5 @@
 - **A phone gets another painting,** one tall page, as an open book would be too small to tap.
 - **Checked against the cartridge.** All 65,536 charts say the same thing in both.
 - **What went wrong.** On the smallest phone the buttons covered the Judge, and a reading printed from a phone ran to two sheets. Printed from a desktop, the book was squashed into the phone's shape, because the browser takes a sheet of paper for a small screen. The first tall page had a stain just where the figures go.
+
+**Live, the same day.** Michael tried it and was happy with it, so it is public.

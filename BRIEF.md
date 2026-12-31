@@ -1,6 +1,6 @@
 # SABLON: brief
 
-Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it, and picked the old book from three looks. Steps 1 to 4 of the order below are built, but not live. What is marked *proposed* is open.
+Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it, and picked the old book from three looks. Steps 1 to 4 of the order below are built and live. What is marked *proposed* is open.
 
 ## What it is, *proposed*
 
@@ -35,7 +35,7 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 1. The look: the page of an old book. **Built.** The other two were the desert at night and a brass tray in a tent, and all three are in `art/trials/looks.jpg`.
 2. The marks and the sum, with a test that they agree with the cartridge for every one of the 65,536 charts. **Built.**
 3. The reading, the cartridge's links, marks made on paper, saved readings and printing on one sheet. **Built.**
-4. The front page. **Built.** Going live waits for Michael.
+4. The front page. **Built, and live since 2026-12-31** at [sablon.retroverse.studio](https://sablon.retroverse.studio/).
 5. The twelve houses.
 6. The sixteen figures, and how it works.
 
