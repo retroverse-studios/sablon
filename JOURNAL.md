@@ -22,3 +22,5 @@
 - **Two to add.** The page of figures has a sum to play with. It is the only rule in the game, and it is one that computers use as well.
 - **The names that are not there.** The figures have Arabic names, and those came first. Seven pages were read, and none said which name goes with which figure. So the page says that, and asks.
 - **What went wrong.** The test said that the adder was wrong, and it was the test that could not add.
+
+Michael looked quickly through the 192 lines and said that they work.

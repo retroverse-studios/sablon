@@ -9,7 +9,7 @@
 
 ## What Michael Borck did
 
-I asked for the web version, and picked the old book from three looks. I am a long-time watcher of the 2600 scene who makes things with AI, and not an expert on geomancy.
+I asked for the web version, and picked the old book from three looks. I tried it before it went live, and looked quickly through the lines of the longer reading. I am a long-time watcher of the 2600 scene who makes things with AI, and not an expert on geomancy.
 
 ## What AI did not make
 
