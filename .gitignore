@@ -1,0 +1,9 @@
+.DS_Store
+._*
+node_modules/
+dist/
+__pycache__/
+journal-raw/
+
+# the paintings as painted, too large to keep here
+art/raw/

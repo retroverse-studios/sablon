@@ -1,0 +1,45 @@
+# SABLON: brief
+
+Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it. Everything marked *proposed* is open.
+
+## What it is, *proposed*
+
+Poke marks in sand with a finger, without counting them. Odd is one dot and even is two. Four rows make a figure, four figures are poked, and all the rest is adding, until one figure is left: the Judge.
+
+On the cartridge the button makes the marks. Here your finger does, and each mark goes where you put it. You can see the whole sum happen, and stop it at any step to ask why.
+
+- **Only the number of marks counts,** so anybody can check the answer. A person's taps are not random, and the page says so.
+- **It is a computer.** Four figures are 16 bits, and every chart comes from those two bytes. That part is true, and it is the best part.
+- **Nothing predicts anything.**
+
+## What it shows, *proposed*
+
+1. **The sand.** Sixteen rows, four at a time. Lift your finger and wait, or tap Next, and the row is counted. The jerboa will do it for you if you ask.
+2. **The sum.** The figures add up in front of you. Stop, step back and step on, with each sum in words.
+3. **The reading.** The four places of the cartridge: Past, Next, The Judge and You, with the answer.
+4. **The longer reading.** The first twelve figures in the twelve houses, which stand for parts of a life: money, home, work, friends. The beginner's book has them already.
+5. **The cartridge's links** open here, and its readings too. Marks that somebody made on paper can be put in by hand.
+6. **All sixteen figures,** each with a page: its Latin name and its Arabic one, what the old books said, and what it adds up to with the others.
+7. **How it works,** a step at a time, as a lesson in odd and even.
+8. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
+9. **A reading to print,** on one sheet. The beginner's book is on the cartridge's page, and the front page links to it.
+
+## Care
+
+- The related ways of divining in West Africa and Madagascar are part of living religions. They are not ours to make a toy of, and are left out.
+- It came to Europe from the Arab world. The pages say so, and name the people who are known. Nobody is dressed up as a fortune teller.
+- The jerboa is our own, as on the cartridge.
+
+## Order, *proposed*
+
+1. The look. Three are on trial in `art/trials/looks.jpg`, all with the same reading: the desert at night, a brass tray in a tent, and the page of an old book.
+2. The sand and the sum, with a test that they agree with the cartridge for every one of the 65,536 charts.
+3. The reading, the cartridge's links and saved readings.
+4. The front page, and going live.
+5. The twelve houses.
+6. The sixteen figures, how it works, and printing.
+
+## To check before it goes on a page
+
+- The Arabic names of the figures. They differ from book to book, so they need a source that can be named, and somebody who reads Arabic would be better than a program.
+- The twelve houses, against more than the one page that the beginner's book used.
