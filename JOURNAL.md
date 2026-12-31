@@ -5,3 +5,11 @@
 - **What it is for.** On the cartridge a button makes the marks. A finger in sand is what this was always meant to be, and a browser has that.
 - **Three looks,** with one reading in all of them. The desert at night was going to be only a place to poke the sand. Then the sky was empty, and the figures went up there as stars, and add themselves down to the Judge just over the dunes.
 - **What went wrong.** The dots for odd and even landed on the jerboa, on the rim of the tray and on the border of the book, and had to be moved.
+
+**The old book, the same day.** Michael picked the old book, because it looks the way the sum looks on the Atari. So the tree of figures on the right-hand page is laid out as it is there: eight, four, two and the Judge.
+
+- **The first thing to play.** You tap marks on the left-hand page. When you stop, they are crossed off in twos, as Ibn Khaldun says to, and one or two are left over. That shows what odd and even mean with no need to explain it.
+- **The sum has a page to itself.** Two figures, a plus, and what they come to, while the same three are lit in the tree. It can be stopped and stepped, which was Michael's idea for the cartridge.
+- **A phone gets another painting,** one tall page, as an open book would be too small to tap.
+- **Checked against the cartridge.** All 65,536 charts say the same thing in both.
+- **What went wrong.** On the smallest phone the buttons covered the Judge, and a reading printed from a phone ran to two sheets. Printed from a desktop, the book was squashed into the phone's shape, because the browser takes a sheet of paper for a small screen. The first tall page had a stain just where the figures go.

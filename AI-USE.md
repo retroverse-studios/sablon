@@ -3,11 +3,13 @@
 ## What generative AI models did
 
 - **The brief.** Wrote it, from the cartridge's brief and book.
-- **The art.** Painted the backgrounds of three looks on trial. The marks and the figures on them are drawn by a program that a model wrote.
+- **The code and its tests.** Wrote all of it.
+- **The words.** Wrote them. The readings are the cartridge's, which models wrote too.
+- **The art.** Painted the book, the tall page and the front page, and the backgrounds of the looks that were not used. The marks and the figures are drawn by the program.
 
 ## What Michael Borck did
 
-I asked for the web version. I am a long-time watcher of the 2600 scene who makes things with AI, and not an expert on geomancy.
+I asked for the web version, and picked the old book from three looks. I am a long-time watcher of the 2600 scene who makes things with AI, and not an expert on geomancy.
 
 ## What AI did not make
 
@@ -16,7 +18,10 @@ I asked for the web version. I am a long-time watcher of the 2600 scene who make
 
 ## How the work is checked
 
-There is nothing to play yet, so nothing has been tested. The reading in the three looks was compared with the cartridge's own code, and it is the same.
+I check the work by playing it. I do not review the code line by line; the automated checks below do that job.
+
+- `pnpm test` works out all 65,536 charts, and compares every reading with what the cartridge's own page says. It also checks the links, the marks and the saved readings.
+- `tests/look.mjs` plays it in Chrome in four sizes of window. It pokes sixteen rows with a mouse, follows the sum, saves, prints, and puts the same rows in by hand.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/sablon/issues) or send a pull request.
 

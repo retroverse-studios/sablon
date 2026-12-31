@@ -1,10 +1,10 @@
 # SABLON: brief
 
-Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it. Everything marked *proposed* is open.
+Written 2026-12-31. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/sablon-2600), as the other seven Fortune Machines have. Michael asked for it, and picked the old book from three looks. Steps 1 to 4 of the order below are built, but not live. What is marked *proposed* is open.
 
 ## What it is, *proposed*
 
-Poke marks in sand with a finger, without counting them. Odd is one dot and even is two. Four rows make a figure, four figures are poked, and all the rest is adding, until one figure is left: the Judge.
+Tap out marks on the page of an old book, without counting them. Odd is one dot and even is two. Four rows make a figure, four figures are poked, and all the rest is adding, until one figure is left: the Judge.
 
 On the cartridge the button makes the marks. Here your finger does, and each mark goes where you put it. You can see the whole sum happen, and stop it at any step to ask why.
 
@@ -14,7 +14,7 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 
 ## What it shows, *proposed*
 
-1. **The sand.** Sixteen rows, four at a time. Lift your finger and wait, or tap Next, and the row is counted. The jerboa will do it for you if you ask.
+1. **The page.** Sixteen rows, four at a time. Lift your finger and wait, or end the row yourself, and its marks are crossed off in twos. The jerboa will do it for you if you ask.
 2. **The sum.** The figures add up in front of you. Stop, step back and step on, with each sum in words.
 3. **The reading.** The four places of the cartridge: Past, Next, The Judge and You, with the answer.
 4. **The longer reading.** The first twelve figures in the twelve houses, which stand for parts of a life: money, home, work, friends. The beginner's book has them already.
@@ -32,12 +32,12 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 
 ## Order, *proposed*
 
-1. The look. Three are on trial in `art/trials/looks.jpg`, all with the same reading: the desert at night, a brass tray in a tent, and the page of an old book.
-2. The sand and the sum, with a test that they agree with the cartridge for every one of the 65,536 charts.
-3. The reading, the cartridge's links and saved readings.
-4. The front page, and going live.
+1. The look: the page of an old book. **Built.** The other two were the desert at night and a brass tray in a tent, and all three are in `art/trials/looks.jpg`.
+2. The marks and the sum, with a test that they agree with the cartridge for every one of the 65,536 charts. **Built.**
+3. The reading, the cartridge's links, marks made on paper, saved readings and printing on one sheet. **Built.**
+4. The front page. **Built.** Going live waits for Michael.
 5. The twelve houses.
-6. The sixteen figures, how it works, and printing.
+6. The sixteen figures, and how it works.
 
 ## To check before it goes on a page
 
