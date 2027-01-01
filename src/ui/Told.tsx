@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { figure, from, how, place, slug } from '../core/figures';
 import { houses, tell } from '../core/tell';
+import { VOICES, type Voice } from '../core/voices';
 import { Book, Dots, Icon, useShape, type Shape } from './Book';
 
 const LAST = 11, PACE = 1900;
@@ -20,10 +21,10 @@ function Sum({ f, i, shape: { leaf: l } }: { f: number[]; i: number; shape: Shap
 }
 
 /** A reading: the chart adding itself up, and what it comes to. */
-export function Told({ head, four, counts, film, question, again, children }: {
-  head: React.RefObject<HTMLHeadingElement | null>; four: number[]; counts?: number[]; film: boolean; question: string; again: () => void; children: React.ReactNode;
+export function Told({ head, four, counts, film, question, again, voice, onVoice, children }: {
+  head: React.RefObject<HTMLHeadingElement | null>; four: number[]; counts?: number[]; film: boolean; question: string; again: () => void; voice: Voice; onVoice: (v: Voice) => void; children: React.ReactNode;
 }) {
-  const shape = useShape(), { leaf: l } = shape, told = tell(four), f = told.figures;
+  const shape = useShape(), { leaf: l } = shape, told = tell(four, voice), f = told.figures;
   const [step, setStep] = useState(film ? 0 : LAST), [rest, setRest] = useState(!film), [still, setStill] = useState(false), [part, setPart] = useState<number | null>(null), [chosen, choose] = useState<number | null>(null), [copied, setCopied] = useState(''), [long, setLong] = useState(false);
   useEffect(() => { if (rest || still) return; const t = setTimeout(() => (step < LAST ? setStep(step + 1) : setRest(true)), step === 0 || step === LAST ? 1500 : PACE); return () => clearTimeout(t); }, [step, rest, still]);
   useEffect(() => { if (film && rest) head.current?.focus({ preventScroll: true }); }, [rest]);
@@ -44,6 +45,7 @@ export function Told({ head, four, counts, film, question, again, children }: {
         <p className="ways"><button className="go" onClick={() => setStill(!still)}>{still ? 'Go on' : 'Stop'}</button> <button className="plain" disabled={step === 0} onClick={() => move(-1)}>A step back</button> <button className="plain" onClick={() => move(1)}>{step === LAST ? 'Read it' : 'A step on'}</button> {step < LAST && <button className="plain" onClick={() => { setStep(LAST); setRest(true); }}>Go to the Judge</button>}</p>
       </div>}
       <div className="told" hidden={!rest}>
+        <p className="voice"><label>Who tells it <select value={voice} onChange={(e) => onVoice(e.target.value as Voice)}>{Object.entries(VOICES).map(([v, o]) => <option key={v} value={v}>{o.label}</option>)}</select></label><span>{VOICES[voice].by}</span></p>
         {question && <p className="question">{question}</p>}
         <h1 ref={head} tabIndex={-1}>{told.answer}</h1>
         <ol className="parts">{told.parts.map((q, i) => (
@@ -53,7 +55,7 @@ export function Told({ head, four, counts, film, question, again, children }: {
         <section className="long" data-open={long || undefined}>
           <h2>The longer reading</h2>
           <p>In the 1500s and after, some readers put the first twelve figures into twelve houses, which came from astrology. So the chart had something to say about everything, whatever it was that you had asked.</p>
-          {long ? <><ol className="houses">{houses(f).map((h, i) => (
+          {long ? <><ol className="houses">{houses(f, voice).map((h, i) => (
             <li key={h.name}><button aria-pressed={chosen === i} onClick={() => { setPart(null); choose(chosen === i ? null : i); }}><Icon n={h.n} /><span><span className="name">{i + 1}. {h.name}: {figure(h.n).name}</span><span className="says">{h.words}</span><span className="small">{h.about}.{h.also.length > 0 && ` It has the same figure as house ${h.also.join('; and house ')}.`} {h.note}</span></span></button></li>
           ))}</ol><p className="small tie">When the same figure turns up in two houses, the old readers took it that the two had something to do with each other.</p></>
             : <p className="after"><button className="plain" onClick={() => setLong(true)}>Read all twelve houses</button></p>}

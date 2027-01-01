@@ -24,3 +24,8 @@
 - **What went wrong.** The test said that the adder was wrong, and it was the test that could not add.
 
 Michael looked quickly through the 192 lines and said that they work.
+
+**Twelve voices, 2027-01-01.** Michael remembered that NUMERON and ASTRON let you choose who tells it, and asked for the same in every big version. SABLON has the same ten, its own voice, and a straight one.
+
+- **What they change.** The words of the four places, and the answer. A test holds each voice to the same yes or no as the cartridge.
+- **What stays.** The 192 lines of the houses are the same whoever tells it. The straight voice has the plain meanings there.

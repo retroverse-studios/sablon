@@ -3,6 +3,7 @@ import { bySlug, figure } from '../core/figures';
 import { link, unlink } from '../core/link';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { title } from '../core/tell';
+import { voiced, type Voice } from '../core/voices';
 import { All, One } from './Figures';
 import { Front } from './Front';
 import { Keep } from './Keep';
@@ -11,7 +12,7 @@ import { Page } from './Page';
 import { Shelf } from './Shelf';
 import { Told } from './Told';
 
-const CODE = 'https://github.com/retroverse-studios/sablon', TITLE = document.title;
+const CODE = 'https://github.com/retroverse-studios/sablon', TITLE = document.title, VOICE = 'sablon-voice';
 /** What is written and not saved. The browser keeps it with this page of its history. */
 type Draft = { id: string | null; asked: string; note: string };
 /** A reading. Its code is made once, because a link is scrambled afresh each time. How many marks there were is known only just after they are made: a link does not hold it. */
@@ -22,7 +23,11 @@ const placeFor = (t: string): Place => { if (t === 'own' || t === 'figures') ret
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
+/** Who told the last one. */
+const teller = (): Voice => { try { const v = localStorage.getItem(VOICE); return voiced(v) ? v : 'house'; } catch { return 'house'; } };
+
 export function App() {
+  const [voice, setVoice] = useState(teller);
   const [way, setWay] = useState(false), [open, setOpen] = useState<Open | null>(null), [question, ask] = useState(''), [list, setList] = useState(stored);
   const [kept, setKept] = useState<Saved | null>(null), [note, setNote] = useState(''), [said, say] = useState(''), [leaving, setLeaving] = useState(false), [trouble, setTrouble] = useState(''), [place, setPlace] = useState<Place>(() => placeFor(location.hash.slice(1)));
   const top = useRef<HTMLHeadingElement>(null);
@@ -49,7 +54,7 @@ export function App() {
   }, [open, kept, question, note]);
   const film = open?.film;
   useEffect(() => { if (!film) { if (way || open || place !== null) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); } }, [way, open?.code, place]);
-  useEffect(() => { document.title = typeof place === 'number' ? `${figure(place).name}: SABLON` : place ? `${place === 'own' ? 'Marks you made yourself' : 'The sixteen figures'}: SABLON` : open ? `${title(open.four)}: SABLON` : TITLE; }, [open, place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${figure(place).name}: SABLON` : place ? `${place === 'own' ? 'Marks you made yourself' : 'The sixteen figures'}: SABLON` : open ? `${title(open.four, voice)}: SABLON` : TITLE; }, [open, place, voice]);
 
   const show = (four: number[], film: boolean, counts?: number[]) => {
     const code = link(four);
@@ -79,7 +84,7 @@ export function App() {
       <main>
         {trouble && <p className="trouble" role="alert">{trouble}</p>}
         {place === 'figures' ? <All head={top} /> : typeof place === 'number' ? <One key={place} n={place} head={top} /> : place === 'own' ? <Own head={top} question={question} ask={ask} onRead={(four) => show(four, true)} /> : open ? (
-          <Told key={open.code} head={top} {...open} question={question} again={again}>
+          <Told key={open.code} head={top} {...open} question={question} again={again} voice={voice} onVoice={(v) => { setVoice(v); try { localStorage.setItem(VOICE, v); } catch { /* then it is for this visit only */ } }}>
             <Keep question={question} ask={(q) => { ask(q); typed(); }} note={note} write={(n) => { setNote(n); typed(); }} saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
           </Told>
         ) : way ? <Page head={top} question={question} onDone={(four, counts) => show(four, true, counts)} leave={leave} />

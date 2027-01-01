@@ -23,6 +23,7 @@ On the cartridge the button makes the marks. Here your finger does, and each mar
 7. **How it works,** a step at a time, as a lesson in odd and even.
 8. **Saved readings,** with the question and a note, kept in the browser and nowhere else. No account and no server.
 9. **A reading to print,** on one sheet. The beginner's book is on the cartridge's page, and the front page links to it.
+10. **Who tells it.** **Built,** 2027-01-01: the ten voices of NUMERON and ASTRON, and a straight one with no jokes, beside the cartridge's own. They change the words of the four places and the answer, and never the figures, or whether the answer is yes or no. The lines of the twelve houses are the same for all but the straight one, which gives the plain meaning.
 
 ## Care
 

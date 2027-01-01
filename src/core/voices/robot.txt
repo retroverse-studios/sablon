@@ -1,0 +1,70 @@
+# past
+Opinions collected: all. Opinions needed: one. It was yours.
+Load: heavy. You carried it. I have a trolley. You did not ask.
+You thought. You thought again. Result was the same both times.
+Task took a long time. Task is still working. This is correct.
+Temperature of one person: high. I am looking at that person.
+Inventory increased. You have announced this nine times.
+Two units met. One unit was you. I checked.
+Startup successful. You are very fond of startup.
+Happiness was detected. Neighbours also detected it.
+Movement: none. Cause: door. Key location: your hand.
+Object missing. You have searched the same drawer six times.
+Pleasant event. Chairs did not move themselves. I have asked them.
+Success. Percent done by you: some.
+Action came first. Thought arrived later and was surprised.
+Process ended. Some noise was produced.
+One foot was inside. One foot was outside. This is an average.
+# next
+Outcome depends on other units. Be polite to other units.
+Slow period. Recommended activity: dig hole. Purpose will follow.
+Quiet period. Close your eyes for eight hours. Do not count them.
+Long route selected. It is the one that arrives.
+Warning: hot. This refers to a person. Do not touch the person.
+Incoming object. Measure your shelf.
+A human will speak. Wait for the end. It has an end.
+A door will open. If it does not, apply force to the door.
+Something funny will occur. I have set an alarm for it.
+You will wait. Waiting is supported. So is a sandwich.
+One item must be deleted. Suggested item: excuses.
+Something beautiful. It also requires labour. I do not know why.
+Quick success, from several sources. Thank each source.
+Energy: full. Plan: file not found.
+A door will close. Check that you are on the side you want.
+Your location will change. Bring your legs.
+# judge
+You are not in charge of this. I have read you the sentence. I am sorry.
+Early difficulty is high. Then you win. Then you keep winning.
+You will receive it. You will then own it. These are different.
+Required units: two. Units present: one. That unit is you.
+Safe: true. Stuck: also true.
+Item will be removed. If you dislike the item, this is a feature.
+Act now. Accept help. The success has a short battery.
+Position is changing. Do not become attached to the floor.
+# you
+Ask a friend who disagrees. Do not correct the friend.
+Go slowly. Moss has zero reported accidents.
+Use fewer words. Example: this.
+Remain standing. Speech module not required.
+Do not send. Read it aloud. Observe your own face.
+Take one. One is the number after none. Stop there.
+Call the human you thought of just now. Yes. That one.
+Begin. Quality may be installed later.
+Be happy. No form is required.
+Remain where you are. You are good at it.
+Release the object. Your arms report relief.
+Be nice. Then perform the task. The order does not matter. Do both.
+Take the small success. Exit while it is still one.
+Count to ten. Repeat. I can do this very fast. You should not.
+Complete the task. You know its name. I have it in writing.
+Move. Direction: any. I have checked. They all exist.
+# answers
+No. I have checked twice.
+No is more likely.
+Yes. Duration: short.
+Not without other units.
+Yes or no. Exactly.
+Yes, if other units help.
+Yes. Difficulty: high.
+Yes. Some work required.
+Yes. No effort detected.

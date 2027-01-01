@@ -4,6 +4,7 @@ import { link, unlink } from '../src/core/link';
 import { APART, pairs, poke, STRAY, type Mark } from '../src/core/marks';
 import { inside, KEY, merge, pack, put, read, take } from '../src/core/shelf';
 import { houses, HOUSES, tell } from '../src/core/tell';
+import { parse, PARTS, voice, voiced, VOICES, type Voice } from '../src/core/voices';
 import { act } from '../src/ui/act';
 import cartridge from './cartridge.json';
 
@@ -32,6 +33,26 @@ describe('the longer reading', () => {
     const f = chart([10, 10, 3, 4]), h = houses(f); expect(h.map((x) => x.n)).toEqual(f.slice(0, 12)); expect(h[0]!.also).toContain('2, Money'); expect(h[1]!.also).toContain('1, You');
     h.forEach((x, i) => expect(x.also.length).toBe(f.slice(0, 12).filter((n) => n === f[i]).length - 1));
   });
+});
+describe('the voices', () => {
+  const who = (Object.keys(VOICES) as Voice[]).filter((v) => v !== 'house'), files = import.meta.glob<string>('../src/core/voices/*.txt', { query: '?raw', import: 'default', eager: true });
+  it('have every line, and no two the same', () => {
+    expect(Object.keys(files)).toHaveLength(who.length);
+    for (const v of who) {
+      const p = parse(files[`../src/core/voices/${v}.txt`]!), all = Object.values(p).flat();
+      for (const [k, n] of Object.entries(PARTS)) expect(p[k as keyof typeof PARTS], `${v}, ${k}`).toHaveLength(n);
+      expect(new Set(all).size, v).toBe(65); for (const l of all) { expect(l.length, l).toBeLessThan(76); expect(l).not.toMatch(/[–—#]/); }
+    }
+  });
+  it('give the same answer as the house voice: yes, no or either', () => {
+    const NO = /^(no|nay|nope|noo+)\b|\bnot\b|\bnay\b|no is more/i, YES = /^(yes|aye)\b/i;
+    for (const v of Object.keys(VOICES) as Voice[]) voice(v).answers.flat().forEach((a, i) => { if (i === 4) return expect(a, v).toMatch(/either|draw|yes or no|evenly|too close|coin/i); const no = [0, 1, 3].includes(i); expect(a, v).toMatch(no ? NO : YES); });
+  });
+  it('tell every chart, with the same figures', () => {
+    for (const v of who) for (let n = 0; n < 65536; n += 97) { const a = tell(four(n)), b = tell(four(n), v); expect(b.figures).toEqual(a.figures); expect(b.because).toBe(a.because); expect(b.answer).toBeTruthy(); b.parts.forEach((p, i) => { expect(p.says).toBeTruthy(); expect(p.n).toBe(a.parts[i]!.n); }); }
+  });
+  it('have a straight one that gives the plain meanings in the houses', () => { const f = tell([1, 2, 3, 4]).figures; houses(f, 'straight').forEach((h) => expect(h.words).toBe(figure(h.n).means)); expect(houses(f, 'pirate')).toEqual(houses(f)); });
+  it('are only these', () => { expect(voiced('pirate')).toBe(true); for (const v of ['', 'toString', null, 3]) expect(voiced(v)).toBe(false); });
 });
 describe('a link', () => {
   it('from the cartridge opens here', () => { for (const [code, f] of cartridge.links) expect(unlink(code as string)).toEqual(f); });

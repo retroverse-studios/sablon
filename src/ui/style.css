@@ -21,7 +21,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 button:disabled { cursor: default; }
 .go { background: var(--blue); color: #fff8e6; border-radius: 0.4rem; padding: 0.5rem 1.5rem; font-weight: 700; } .go:hover { background: #142a70; } .go:disabled { opacity: 0.45; background: var(--blue); }
 .plain { color: var(--blue); text-decoration: underline; text-underline-offset: 0.18em; } .plain:hover { color: #0f1f55; } .plain:disabled { opacity: 0.5; }
-input, textarea { font: inherit; color: inherit; background: #fffaea; border: 1.5px solid var(--soft); border-radius: 6px; min-height: 46px; padding: 0.4rem 0.7rem; width: 100%; } textarea { resize: vertical; }
+input, textarea, select { font: inherit; color: inherit; background: #fffaea; border: 1.5px solid var(--soft); border-radius: 6px; min-height: 46px; padding: 0.4rem 0.7rem; width: 100%; } textarea { resize: vertical; }
 .ways, .files, .warn, .after { display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; align-items: center; }
 .icon { width: 2.6rem; flex: none; } .icon circle { fill: var(--red); }
 
@@ -52,6 +52,7 @@ footer { padding: 2.5rem var(--side); font-size: 1.08rem; color: var(--soft); } 
 .reading .where { position: sticky; top: 0.6rem; }
 .look { padding-top: 0.9rem; min-height: 9rem; } .about { display: flex; gap: 1.2rem; } .about .icon { width: 3.2rem; align-self: start; } .about p { margin: 0.3rem 0 0; max-width: 46rem; }
 .told h1 { margin-bottom: 0.6rem; }
+.voice { margin-bottom: 1.1rem; } .voice label { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem; font-weight: 700; } .voice select { width: auto; max-width: 100%; } .voice span { display: none; }
 .parts li { border-top: 1px solid var(--line); } .parts li:last-child { border-bottom: 1px solid var(--line); margin-bottom: 1rem; } .parts button { display: flex; gap: 1.1rem; align-items: flex-start; width: 100%; text-align: left; padding: 0.7rem 0; } .parts .icon { margin-top: 0.3rem; } .parts button:hover .words, .parts button[aria-pressed=true] .words { color: var(--blue); }
 .keep { background: var(--deep); border-radius: 8px; padding: 1.1rem 1.2rem; margin: 1.4rem 0; } .keep h2 { font-size: 1.5rem; } .keep label { display: block; font-weight: 700; margin-bottom: 0.7rem; } .keep label > * { font-weight: 400; } .keep p:last-child { margin: 0; }
 .paper { display: none; }
@@ -102,6 +103,7 @@ blockquote { margin: 1.5rem 0; padding: 1rem 1.3rem; background: var(--deep); bo
   .reading { display: block; padding: 0; } .reading .where { position: static; margin: 0 auto 4mm; width: 128mm; } svg[data-picking] .fig, svg[data-picking] .rule { opacity: 1 !important; }
   .where:has([data-tall]) { float: left; width: 57mm; margin: 0 7mm 2mm 0; } .reading .book { width: 100%; } .where:has([data-tall]) + .told .parts { grid-template-columns: 1fr !important; } ul.paper { clear: both; }
   .parts { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; border-bottom: 1px solid #999; margin-bottom: 3mm; } .parts li { break-inside: avoid; } .parts li:last-child { margin-bottom: 0; border-bottom: 0; } .parts button { padding: 1.3mm 0; } .parts .small, .told > p.small { display: none; }
+  .voice { margin: 0; } .voice label { display: none; } .voice span { display: block; }
   .where:not(:has([data-tall])):has(+ .told [data-open]) { width: 104mm !important; }
   .long { border: 0; padding: 0; margin: 0 0 3mm; } .long:not([data-open]), .long > p, .houses .small { display: none; } .long h2 { font-size: 14pt; margin: 0 0 1mm; } .houses { columns: 2; column-gap: 7mm; } .houses li { break-inside: avoid; } .houses li:last-child { margin: 0; } .houses button { padding: 0.9mm 0; min-height: 0; gap: 3mm; } .houses .icon { width: 5.5mm; margin-top: 0.6mm; } .houses .name { font-size: 9.6pt; } .says { font-size: 10.8pt; color: inherit !important; }
   .told:not(:has([data-open])) ul.paper { display: block; columns: 2; column-gap: 7mm; font-size: 9.6pt; line-height: 1.35; } .paper li { margin-bottom: 1.8mm; break-inside: avoid; } .keep { display: contents; } .keep .paper { display: block; clear: both; margin: 0 0 3mm; white-space: pre-line; border-left: 0.6mm solid #999; padding-left: 4mm; }
